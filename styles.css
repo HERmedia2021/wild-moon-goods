@@ -1,0 +1,146 @@
+:root {
+  --forest: #1F4D35;
+  --forest-card: #2A6044;
+  --moss: #3F7D58;
+  --leaf: #2E7D4F;
+  --mint: #8FD3A8;
+  --mint-text: #D9EFE2;
+  --blush: #FFE3EF;
+  --pink: #FF9EC7;
+  --pink-soft: #FFD6E8;
+  --berry: #5C1238;
+  --berry-bright: #A3195B;
+  --rose: #E05297;
+  --ink: #3A3F5C;
+  --accent: #FF9EC7;
+  --display: 'Fredoka', sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--forest);
+  color: var(--blush);
+  font-family: 'Nunito', system-ui, sans-serif;
+}
+a { color: var(--blush); }
+a:hover { color: #FFFFFF; }
+img { display: block; height: auto; }
+h1, h2, h3 { font-family: var(--display); }
+
+.wrap { max-width: 1200px; margin: 0 auto; }
+.section { padding: 80px 32px; }
+.eyebrow { margin: 0 0 16px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; font-size: 14px; }
+.h2 { margin: 0 0 8px; font-size: 44px; }
+.pill { display: inline-block; border-radius: 999px; font-weight: 700; text-decoration: none; }
+.btn-accent { background: var(--accent); color: var(--forest); }
+.btn-accent:hover { color: var(--forest); filter: brightness(1.05); }
+.btn-outline { border: 2px solid var(--blush); }
+.row-wrap { display: flex; flex-wrap: wrap; }
+
+/* Header */
+.site-header { max-width: 1200px; margin: 0 auto; padding: 24px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }
+.brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+.brand span { font-family: var(--display); font-weight: 700; font-size: 26px; letter-spacing: 0.5px; }
+.site-nav { display: flex; flex-wrap: wrap; gap: 8px; }
+.site-nav a { padding: 12px 16px; text-decoration: none; font-weight: 700; }
+.site-nav a.pill { padding: 12px 20px; }
+
+/* Hero */
+.hero { max-width: 1200px; margin: 0 auto; padding: 48px 32px 80px; display: flex; flex-wrap: wrap; align-items: center; gap: 48px; }
+.hero-copy { flex: 1 1 460px; min-width: 0; }
+.hero .eyebrow { color: var(--mint); }
+.hero h1 { margin: 0; font-weight: 700; font-size: clamp(44px, 6vw, 76px); line-height: 1.02; color: #FFFFFF; }
+.hero p.lead { margin: 24px 0 32px; font-size: 20px; line-height: 1.55; max-width: 520px; }
+.hero .cta { gap: 12px; }
+.hero .cta a { padding: 16px 28px; font-size: 18px; }
+.hero img { flex: 1 1 380px; min-width: 0; max-width: 520px; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 32px; }
+
+/* Shop by kind */
+.shop { background: var(--blush); color: var(--forest); }
+.shop .sub { margin: 0 0 40px; font-size: 18px; color: var(--ink); }
+.kinds { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+.kind { padding: 0 0 24px; overflow: hidden; border-radius: 24px; text-decoration: none; display: flex; flex-direction: column; gap: 8px; min-height: 160px; transition: transform .15s ease; }
+.kind:hover { transform: translateY(-3px); }
+.kind img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; margin-bottom: 8px; }
+.kind strong { font-family: var(--display); font-size: 28px; font-weight: 700; padding: 0 24px; }
+.kind span { padding: 0 24px; }
+.kind.moss { background: var(--moss); color: #FFFFFF; }
+.kind.pink { background: var(--pink); color: var(--forest); }
+.kind.leaf { background: var(--leaf); color: #FFFFFF; }
+.kind.white { background: #FFFFFF; color: var(--forest); border: 2px solid var(--forest); }
+.kind.berry { background: var(--pink); color: var(--berry); }
+.kind:hover.moss, .kind:hover.leaf { color: #FFFFFF; }
+.kind:hover.pink, .kind:hover.white { color: var(--forest); }
+.kind:hover.berry { color: var(--berry); }
+
+/* Product cards */
+.section-head { justify-content: space-between; align-items: flex-end; gap: 16px; margin-bottom: 40px; }
+.section-head .h2 { color: #FFFFFF; }
+.section-head p { margin: 0; font-size: 18px; }
+.section-head .pill { padding: 12px 20px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 24px; }
+.card { border-radius: 24px; overflow: hidden; display: flex; flex-direction: column; }
+.card img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.card-body { padding: 20px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+.card h3 { margin: 0; font-size: 22px; }
+.card p { margin: 0; font-size: 15px; line-height: 1.5; }
+.card .kind-label { font-size: 13px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--mint); }
+.card-foot { display: flex; justify-content: space-between; align-items: center; margin-top: auto; padding-top: 12px; }
+.card-foot .price { font-weight: 700; font-size: 18px; }
+.card-foot .pill { padding: 10px 16px; }
+.card.dark { background: var(--forest-card); }
+.card.dark h3 { color: #FFFFFF; }
+.card.dark p { color: var(--mint-text); }
+.card.light { background: #FFFFFF; }
+.card.light .pill { background: var(--rose); color: #FFFFFF; }
+
+/* Jewelry */
+.jewelry { background: var(--pink-soft); color: var(--berry); }
+.jewelry a { color: inherit; }
+.jewelry-intro { gap: 48px; align-items: center; margin-bottom: 48px; }
+.jewelry-intro > div { flex: 1 1 460px; min-width: 0; }
+.jewelry-intro .eyebrow { margin-bottom: 12px; color: var(--berry-bright); }
+.jewelry-intro h2 { margin: 0 0 16px; font-size: 52px; line-height: 1.05; }
+.jewelry-intro p { margin: 0 0 24px; font-size: 19px; line-height: 1.6; }
+.jewelry-intro img { flex: 1 1 340px; min-width: 0; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 28px; }
+.tags { gap: 10px; }
+.tag { padding: 10px 18px; background: var(--pink); border-radius: 999px; font-weight: 700; }
+
+/* Makers */
+.makers { background: var(--moss); color: #FFFFFF; }
+.makers .wrap { display: flex; flex-wrap: wrap; gap: 48px; align-items: center; }
+.makers img { flex: 1 1 340px; min-width: 0; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 28px; }
+.makers .copy { flex: 1 1 460px; min-width: 0; }
+.makers h2 { margin: 0 0 16px; font-size: 44px; }
+.makers p { margin: 0 0 16px; font-size: 19px; line-height: 1.6; }
+.makers p:last-of-type { margin-bottom: 24px; }
+.makers .tags { gap: 12px; }
+.makers .tag { background: var(--forest); }
+
+/* How it gets made */
+.process { background: var(--blush); color: var(--forest); }
+.process h2 { margin: 0 0 40px; font-size: 44px; text-align: center; }
+.steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px; }
+.step { padding: 28px; background: #FFFFFF; border-radius: 24px; }
+.step .num { font-family: var(--display); font-size: 40px; font-weight: 700; color: var(--moss); }
+.step h3 { margin: 8px 0; font-size: 22px; }
+.step p { margin: 0; line-height: 1.5; }
+
+/* Etsy */
+.etsy { text-align: center; }
+.etsy .wrap { max-width: 720px; }
+.etsy h2 { margin: 0 0 16px; font-size: 44px; color: #FFFFFF; }
+.etsy p { margin: 0 0 32px; font-size: 19px; line-height: 1.6; }
+.etsy .pill { padding: 18px 32px; font-size: 18px; }
+
+.site-footer { padding: 32px; border-top: 1px solid var(--leaf); text-align: center; font-size: 15px; color: var(--mint-text); }
+
+@media (max-width: 640px) {
+  .section { padding: 56px 20px; }
+  .site-header { padding: 20px; }
+  .hero { padding: 24px 20px 56px; gap: 32px; }
+  .h2, .makers h2, .process h2, .etsy h2 { font-size: 36px; }
+  .jewelry-intro h2 { font-size: 40px; }
+}
